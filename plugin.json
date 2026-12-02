@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Muhammad Iqbal Maulana"
+  },
+  "description": "A modular anti-slop skill suite for AI coding agents, covering comment hygiene, engineering quality, security, testing, performance, UI, accessibility, responsive layout, copywriting, and reference-driven design reproduction.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Audit this change for correctness, AI slop, and unintended scope.",
+          "Improve these code comments without changing executable code.",
+          "Build or refine this interface using its real design direction."
+        ],
+        "developerName": "Muhammad Iqbal Maulana",
+        "displayName": "UltrantiSlop",
+        "longDescription": "A focused skill suite for AI coding agents. Start with the Antislop core, then load specialist guidance for code comments, engineering discipline, security, testing, performance, UI craft, accessibility, responsive layouts, copywriting, and reference-based design reproduction.",
+        "shortDescription": "Anti-slop skills for AI code"
+      }
+    }
+  },
+  "homepage": "https://github.com/iqbalmaulana228/UltrantiSlop",
+  "keywords": [
+    "anti-slop",
+    "coding-agent",
+    "software-quality",
+    "code-comments",
+    "engineering",
+    "security",
+    "testing",
+    "performance",
+    "ui-design",
+    "accessibility",
+    "responsive-design",
+    "copywriting"
+  ],
+  "name": "ultrantislop",
+  "repository": "https://github.com/iqbalmaulana228/UltrantiSlop",
+  "version": "1.0.0"
+}
