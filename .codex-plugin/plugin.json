@@ -1,20 +1,20 @@
 {
   "interface": {
-    "capabilities": [],
+    "displayName": "UltrantiSlop",
+    "shortDescription": "Anti-slop skills for AI code",
+    "longDescription": "An 11-skill quality system for coding agents. Start with the Antislop core, then route work to focused specialists for comment hygiene, engineering discipline, security, testing, performance, UI craft, accessibility, responsive layout, copywriting, and pixel-accurate reference reproduction. Preserve intent, minimize unnecessary changes, and verify results with evidence.",
+    "developerName": "Muhammad Iqbal Maulana",
     "category": "Productivity",
+    "capabilities": [],
     "defaultPrompt": [
       "Audit this change for correctness, AI slop, and unintended scope.",
       "Improve these code comments without changing executable code.",
       "Build or refine this interface using its real design direction."
-    ],
-    "developerName": "Muhammad Iqbal Maulana",
-    "displayName": "UltrantiSlop",
-    "longDescription": "A focused skill suite for AI coding agents. Start with the Antislop core, then load specialist guidance for code comments, engineering discipline, security, testing, performance, UI craft, accessibility, responsive layouts, copywriting, and reference-based design reproduction.",
-    "shortDescription": "Anti-slop skills for AI code"
+    ]
   },
   "name": "ultrantislop",
-  "version": "1.0.0",
-  "description": "A modular anti-slop skill suite for AI coding agents, covering comment hygiene, engineering quality, security, testing, performance, UI, accessibility, responsive layout, copywriting, and reference-driven design reproduction.",
+  "version": "1.0.1",
+  "description": "A practical anti-slop toolkit for coding agents: 11 modular skills for code comments, engineering, security, testing, performance, UI, accessibility, responsive layouts, copywriting, and reference-based design.",
   "author": {
     "name": "Muhammad Iqbal Maulana"
   },

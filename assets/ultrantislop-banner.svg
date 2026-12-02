@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+  <title id="title">UltrantiSlop</title>
+  <desc id="desc">A modular engineering quality system for coding agents, represented by a central core connected to specialist skills.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111d32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64e6bd"/>
+      <stop offset="1" stop-color="#5ba8ff"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#64e6bd"/>
+      <stop offset="1" stop-color="#7db7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="460" rx="28" fill="url(#bg)"/>
+  <path d="M0 365 C290 300 420 470 735 395 S1240 300 1600 360" fill="none" stroke="#263a55" stroke-width="1.5" opacity=".7"/>
+  <path d="M0 390 C330 330 440 480 780 418 S1270 330 1600 390" fill="none" stroke="#263a55" stroke-width="1" opacity=".45"/>
+  <g transform="translate(104 102)">
+    <rect width="8" height="184" rx="4" fill="url(#accent)"/>
+    <text x="42" y="74" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="750" letter-spacing="-3">UltrantiSlop</text>
+    <text x="44" y="126" fill="#a9bad1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="450">A modular quality system for coding agents.</text>
+    <g transform="translate(44 158)">
+      <rect width="166" height="38" rx="19" fill="#17283a" stroke="#31526b"/>
+      <text x="83" y="25" text-anchor="middle" fill="#8de9cb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">LESS NOISE</text>
+      <rect x="180" width="177" height="38" rx="19" fill="#17283a" stroke="#31526b"/>
+      <text x="268.5" y="25" text-anchor="middle" fill="#9cc8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">BETTER EVIDENCE</text>
+      <rect x="371" width="165" height="38" rx="19" fill="#17283a" stroke="#31526b"/>
+      <text x="453.5" y="25" text-anchor="middle" fill="#ffd08a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">REAL CRAFT</text>
+    </g>
+  </g>
+  <g transform="translate(1055 52)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#47617f" stroke-width="2">
+      <path d="M210 178 L90 78 L12 78"/><path d="M210 178 L82 280 L12 280"/>
+      <path d="M210 178 L335 68 L450 68"/><path d="M210 178 L355 178 L470 178"/>
+      <path d="M210 178 L335 290 L455 290"/>
+      <path d="M210 178 L210 45"/>
+    </g>
+    <g fill="#13243a" stroke="#3f617f" stroke-width="1.5">
+      <rect x="-12" y="54" width="112" height="48" rx="12"/>
+      <rect x="-12" y="256" width="112" height="48" rx="12"/>
+      <rect x="438" y="44" width="112" height="48" rx="12"/>
+      <rect x="458" y="154" width="112" height="48" rx="12"/>
+      <rect x="443" y="266" width="112" height="48" rx="12"/>
+      <rect x="154" y="0" width="112" height="48" rx="12"/>
+    </g>
+    <g fill="#d6e5f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" text-anchor="middle">
+      <text x="44" y="83">CODE</text><text x="44" y="285">TEST</text>
+      <text x="494" y="73">SECURITY</text><text x="514" y="183">UI / UX</text>
+      <text x="499" y="295">COPY</text><text x="210" y="29">PERFORMANCE</text>
+    </g>
+    <circle cx="210" cy="178" r="80" fill="#0e1c2e" stroke="url(#accent)" stroke-width="3"/>
+    <circle cx="210" cy="178" r="65" fill="none" stroke="#33536c" stroke-width="1.5" stroke-dasharray="3 8"/>
+    <path d="M180 145 L210 128 L240 145 L240 211 L210 228 L180 211 Z" fill="#142a40" stroke="url(#accent2)" stroke-width="2"/>
+    <path d="M193 176 L205 188 L229 162" fill="none" stroke="#8df0cf" stroke-width="7"/>
+    <circle cx="90" cy="78" r="4" fill="#64e6bd" stroke="none"/>
+    <circle cx="82" cy="280" r="4" fill="#64e6bd" stroke="none"/>
+    <circle cx="335" cy="68" r="4" fill="#5ba8ff" stroke="none"/>
+    <circle cx="355" cy="178" r="4" fill="#5ba8ff" stroke="none"/>
+    <circle cx="335" cy="290" r="4" fill="#ffc977" stroke="none"/>
+    <circle cx="210" cy="45" r="4" fill="#8df0cf" stroke="none"/>
+  </g>
+  <text x="105" y="408" fill="#7087a4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="1.6">11 SPECIALIST SKILLS  ·  ONE SHARED DELIVERY STANDARD</text>
+</svg>
